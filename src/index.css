@@ -1,0 +1,63 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --somaj-navy: #102A43;
+    --somaj-blue: #2563EB;
+    --somaj-teal: #12B8A6;
+    --somaj-bg: #F8FAFC;
+    --somaj-surface: #FFFFFF;
+    --somaj-text: #172B4D;
+    --somaj-muted: #526077;
+    --somaj-border: #E2E8F0;
+  }
+
+  .dark {
+    --somaj-navy: #0F2338;
+    --somaj-blue: #3B82F6;
+    --somaj-teal: #14B8A6;
+    --somaj-bg: #0B192C;
+    --somaj-surface: #102A43;
+    --somaj-text: #F8FAFC;
+    --somaj-muted: #9FB3C8;
+    --somaj-border: #243B53;
+  }
+
+  html {
+    font-family: "Inter", "Noto Sans Bengali", system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: "Plus Jakarta Sans", "Noto Sans Bengali", "Inter", sans-serif;
+    text-wrap: balance;
+  }
+
+  .font-mono-tabular {
+    font-family: "JetBrains Mono", "Noto Sans Bengali", ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
